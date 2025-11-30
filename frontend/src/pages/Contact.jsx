@@ -16,31 +16,34 @@ export default function Contact() {
   };
 
   const handleSendMessage = async () => {
-    const { name, email, subject, message } = formData;
+  if (!name || !email || !subject || !message) {
+    setStatus("❌ Please fill out all fields.");
+    return;
+  }
 
-    if (!name || !email || !subject || !message) {
-      setStatus("❌ Please fill in all fields.");
-      return;
+  try {
+    const res = await fetch("https://ebahay-backend.onrender.com/api/send-email", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, email, subject, message }),
+    });
+
+    const data = await res.json();
+
+    if (res.ok) {
+      setStatus("✅ Message sent successfully!");
+      setName("");
+      setEmail("");
+      setSubject("");
+      setMessage("");
+    } else {
+      setStatus("❌ Failed to send message: " + (data.error?.message || ""));
     }
-
-    try {
-      const res = await fetch("http://localhost:5000/api/send-email", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, subject, message }),
-      });
-
-      if (res.ok) {
-        setStatus("✅ Message sent successfully!");
-        setFormData({ name: "", email: "", subject: "", message: "" });
-      } else {
-        setStatus("❌ Failed to send message. Try again later.");
-      }
-    } catch (err) {
-      console.error(err);
-      setStatus("❌ Error sending message. Check your connection.");
-    }
-  };
+  } catch (err) {
+    console.error(err);
+    setStatus("❌ Error sending message. Check your connection.");
+  }
+};
 
   return (
     <div className="contact-container">
