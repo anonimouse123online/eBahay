@@ -1,0 +1,191 @@
+.home-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+/* Two-column layout */
+.home-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.home-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.home-image {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.home-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Titles */
+.page-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #111827;
+  font-weight: 600;
+  border-left: 4px solid #2563eb;
+  padding-left: 12px;
+}
+
+/* Paragraphs */
+.page-text {
+  font-size: 17px;
+  margin-bottom: 15px;
+  color: #374151;
+  line-height: 1.7;
+}
+
+/* Contact button */
+.contact-btn {
+  margin-top: 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.contact-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Modal Styles */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-content h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.modal-content textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.send-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.send-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.modal-close {
+  background-color: #ef4444;
+  margin-left: 10px;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.modal-close:hover {
+  background-color: #b91c1c;
+}
+
+.modal-status {
+  margin-top: 10px;
+  font-weight: 500;
+  color: green;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-content {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+
+  .page-text {
+    font-size: 16px;
+  }
+
+  .home-image img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-title {
+    font-size: 38px;
+  }
+
+  .page-text {
+    font-size: 19px;
+  }
+}

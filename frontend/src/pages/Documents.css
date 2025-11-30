@@ -1,0 +1,54 @@
+.documents-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.documents-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  border-left: 4px solid #2563eb;
+  padding-left: 12px;
+  color: #111827;
+}
+
+.documents-text {
+  font-size: 17px;
+  margin-bottom: 15px;
+  color: #374151;
+}
+
+.documents-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.documents-list li {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.download-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.documents-note {
+  font-size: 16px;
+  color: #374151;
+}

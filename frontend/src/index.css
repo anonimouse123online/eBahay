@@ -1,0 +1,17 @@
+/* index.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #333;
+}
+/* Adds spacing only between sections */
+.section-spacing {
+  padding: 80px 20px;  /* top and bottom spacing for each section */
+  scroll-margin-top: 70px; /* offset for sticky navbar when scrolling via anchor */
+}

@@ -1,0 +1,43 @@
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+  line-height: 1.7;
+}
+
+.about-title {
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  border-left: 4px solid #2563eb;
+  padding-left: 12px;
+  color: #111827;
+}
+
+.about-text {
+  font-size: 17px;
+  margin-bottom: 15px;
+  color: #374151;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 28px;
+  }
+  .about-text {
+    font-size: 16px;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+  .about-title {
+    font-size: 38px;
+  }
+  .about-text {
+    font-size: 19px;
+  }
+}
